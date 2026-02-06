@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>GaaonSaathi AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>🌲 GaaonSaathi AI</h1>
+    <div class="subtitle">
+        Low-Bandwidth Voice & Text Assistant for Rural Areas
+    </div>
+
+    <!-- TEXT MODE -->
+    <form method="POST">
+        <select name="language">
+            <option value="en">English</option>
+            <option value="hi">Hindi</option>
+        </select>
+
+        <input type="text" name="query" placeholder="Type your question">
+
+        <button type="submit">Ask (Type)</button>
+    </form>
+
+    <br>
+
+    <!-- VOICE MODE -->
+    <form method="POST">
+        <input type="hidden" name="voice" value="1">
+
+        <select name="language">
+            <option value="en">English</option>
+            <option value="hi">Hindi</option>
+        </select>
+
+        <button type="submit">🎤 Speak</button>
+    </form>
+
+    {% if spoken_text %}
+        <p><b>You said:</b> {{ spoken_text }}</p>
+    {% endif %}
+
+    {% if response %}
+        <div class="response">
+            {{ response }}
+        </div>
+    {% endif %}
+</div>
+
+</body>
+</html>
