@@ -12,7 +12,8 @@ body {
     /* Dark forest background */
     background-image:
         linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.75)),
-        url("https://images.unsplash.com/photo-1501785888041-af3ef285b470");
+        url("/static/bg.jpg");
+;
 
     background-size: cover;
     background-position: center;
@@ -138,4 +139,19 @@ button:hover {
 p {
     font-size: 13px;
     color: #cccccc;
+}
+.dropdown {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    background-color: #1f1f1f;
+    color: white;
+    border: 1px solid #4caf50;
+    font-size: 16px;
+}
+
+/* Important */
+.dropdown option {
+    background-color: #1f1f1f;
+    color: white;
 }
