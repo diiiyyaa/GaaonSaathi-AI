@@ -1,50 +1,274 @@
 {
-  "fever": "Drink fluids and rest. If fever continues for more than two days, visit a doctor.",
-  "headache": "Take rest and stay hydrated. If pain is severe, consult a doctor.",
-  "joint pain": "Massage with warm oil and take proper rest.",
-  "back pain": "Apply warm compress and avoid heavy lifting.",
-  "knee pain": "Massage with warm oil and do light exercise daily.",
-  "cough": "Drink warm turmeric milk or honey with warm water.",
-  "cold and cough": "Take steam inhalation and drink warm fluids.",
-  "sore throat": "Gargle with warm salt water twice daily.",
-  "stomach pain": "Drink jeera water or warm ajwain water.",
-  "gas problem": "Boil ajwain in water and drink it warm.",
-  "loose motion": "Drink ORS solution and eat banana or rice.",
-  "vomiting": "Sip small amounts of water and drink ginger tea.",
-  "weakness": "Drink milk with dates and eat nutritious food.",
-  "low energy": "Eat bananas and stay hydrated.",
-  "heat stroke": "Move to a cool place and drink plenty of fluids.",
-  "dehydration": "Drink ORS or lemon water with salt and sugar.",
-  "white discharge": "Maintain hygiene. If itching or smell continues, consult a doctor.",
-  "period pain": "Use hot water bag and drink warm ginger tea.",
-  "irregular periods": "Maintain healthy diet and reduce stress.",
-  "missed period": "Missed period can be due to stress or hormonal changes.",
-  "high blood pressure": "Reduce salt intake and walk daily.",
-  "diabetes": "Eat balanced diet and exercise regularly.",
-  "organic fertilizer": "Compost and cow dung manure improve soil health naturally.",
-  "wheat fertilizer": "Use DAP at sowing and urea after 25 to 30 days.",
-  "rice fertilizer": "Apply nitrogen fertilizer in split doses.",
-  "crop rotation": "Crop rotation improves soil fertility and reduces pests.",
-  "pest control": "Use neem oil spray or recommended pesticides.",
-  "drip irrigation": "Drip irrigation saves water and increases productivity.",
-  "soil testing": "Soil testing helps in selecting proper fertilizers.",
-  "rain forecast": "Check local weather updates before planning irrigation.",
-  "heat wave advice": "Irrigate crops early morning or late evening during heat waves.",
-  "cold wave advice": "Cover young plants at night to protect from frost.",
-  "pm kisan scheme": "PM Kisan provides six thousand rupees per year to eligible farmers.",
-  "kisan credit card": "Kisan Credit Card provides low interest loans to farmers.",
-  "government loan for farmers": "Farmers can apply for agricultural loans from nearby banks.",
-  "start small business": "Identify a product needed in your village and start on small scale.",
-  "low investment business": "You can start tailoring, pickle making, tea stall or vegetable selling.",
-  "dairy farming": "Maintain clean shelter and proper feed for good milk production.",
-  "goat farming": "Goat farming requires less investment and gives good returns.",
-  "poultry farming": "Maintain hygiene and proper ventilation in poultry farm.",
-  "tailoring business": "Buy a sewing machine and promote your services locally.",
-  "pickle business": "Prepare pickles hygienically and sell in local market.",
-  "tea stall business": "Choose a good location and maintain cleanliness.",
-  "vegetable shop": "Buy fresh vegetables from wholesale market and sell with small profit.",
-  "flour mill business": "Install small grinding machine and offer grain grinding services.",
-  "mushroom farming": "Use clean room setup and sell mushrooms to local markets.",
-  "self help group": "Form a group and start business together with small savings.",
-  "mudra loan": "Apply under Mudra scheme through bank with simple business plan."
+  "fever remedy": "Fever is usually caused by infection and raises body temperature. Drink plenty of water and take proper rest to recover. Use a wet cloth on the forehead for relief. Eat light and nutritious food. Consult a doctor if fever lasts more than 2–3 days or becomes very high.",
+  "high fever": "High fever may indicate a serious infection in the body. Take paracetamol as prescribed and stay hydrated. Rest in a cool and comfortable environment. Avoid heavy or oily food. Seek medical help if temperature exceeds 102°F or continues.",
+  "cold problem": "Cold is a common viral infection affecting nose and throat. Drink warm fluids like tea or soup and take proper rest. Avoid cold food and exposure to cold air. Steam inhalation can help relieve congestion. Consult a doctor if symptoms worsen.",
+  "severe cough": "Severe cough may be due to infection or throat irritation. Take steam inhalation and drink warm water frequently. Honey and ginger can soothe the throat. Avoid cold drinks and dusty environments. See a doctor if cough lasts more than a week.",
+  "dry cough": "Dry cough happens due to throat irritation without mucus. Drink warm water and avoid cold items or irritants. Honey or herbal tea can give relief. Rest your voice and avoid smoke exposure. Consult a doctor if it continues for long.",
+  "body pain": "Body pain can occur due to fatigue, stress, or infection. Take proper rest and avoid heavy physical activity. Light stretching can help reduce stiffness. Drink enough water and eat healthy food. Consult a doctor if pain is severe or persistent.",
+  "muscle pain": "Muscle pain may happen due to strain or overuse. Apply a warm compress to the affected area. Gentle massage can help improve blood flow. Rest the muscle to allow healing. Seek medical advice if pain does not improve.",
+  "eye irritation": "Eye irritation can be caused by dust, pollution, or infection. Wash eyes with clean water and avoid rubbing. Rest your eyes and limit screen time. Use clean cloth if needed. Consult a doctor if redness or pain continues.",
+  "ear infection": "Ear infection may cause pain, discomfort, or hearing issues. Keep the ear dry and avoid inserting objects. Use prescribed drops if advised. Do not ignore severe pain or discharge. Visit a doctor if symptoms persist.",
+  "skin infection": "Skin infections can cause redness, itching, or swelling. Maintain proper hygiene and keep the area clean. Apply suitable ointment as advised. Avoid scratching the affected area. Consult a doctor if it spreads or worsens.",
+  "rash problem": "Rashes can be caused by allergies, heat, or infection. Keep the area clean and dry at all times. Use medicated cream if needed. Avoid tight clothing and irritants. Consult a doctor if rash increases or causes pain.",
+  "itching skin": "Itching may occur due to dryness or allergy. Use anti-allergy or soothing cream for relief. Avoid scratching to prevent infection. Keep skin moisturized and clean. Seek medical advice if itching is severe.",
+  "hair fall": "Hair fall can be due to stress, poor diet, or hormonal changes. Eat protein-rich and healthy food. Apply oil regularly and avoid harsh chemicals. Maintain a proper hair care routine. Consult a doctor if hair fall is excessive.",
+  "weak immunity": "Weak immunity makes the body prone to infections. Eat fruits, vegetables, and balanced meals. Exercise regularly and get proper sleep. Stay hydrated throughout the day. Avoid stress and unhealthy habits.",
+  "low blood pressure": "Low blood pressure may cause dizziness or weakness. Drink more fluids and increase salt intake if advised. Avoid sudden movements. Eat small and frequent meals. Consult a doctor if symptoms are frequent.",
+  "heart problem": "Heart problems can affect blood circulation and health. Avoid oily and junk food. Exercise regularly and maintain healthy weight. Do not ignore chest pain or discomfort. Consult a doctor for proper diagnosis.",
+  "breathing problem": "Breathing problems may be due to asthma or infection. Sit in fresh air and stay calm. Avoid dust and pollution. Use inhaler if prescribed. Seek immediate help if breathing becomes difficult.",
+  "asthma": "Asthma causes difficulty in breathing due to airway blockage. Avoid triggers like dust and smoke. Carry inhaler if prescribed by doctor. Practice breathing exercises regularly. Consult doctor for proper management.",
+  "gas acidity": "Acidity occurs due to excess stomach acid. Avoid spicy and oily food. Eat small and frequent meals. Drink warm water after eating. Consult a doctor if acidity happens regularly.",
+  "indigestion": "Indigestion happens when food is not properly digested. Eat light and simple food. Avoid overeating and junk food. Drink warm water for relief. Consult doctor if discomfort continues.",
+  "constipation": "Constipation is caused by low fiber and water intake. Eat fruits, vegetables, and fiber-rich food. Drink plenty of water daily. Stay physically active. Consult doctor if problem persists.",
+  "food poisoning": "Food poisoning occurs from contaminated food or water. Drink ORS and stay hydrated. Avoid solid food initially. Eat light meals after recovery starts. Seek medical help if symptoms are severe.",
+  "viral infection": "Viral infections cause fever, cold, or weakness. Take proper rest and drink fluids. Eat nutritious food to recover faster. Avoid contact with others to prevent spread. Consult doctor if symptoms worsen.",
+  "sunburn": "Sunburn happens due to excessive sun exposure. Apply aloe vera or soothing lotion. Avoid direct sunlight for some time. Drink plenty of water. Use sunscreen to prevent further damage.",
+  "cold weather care": "Cold weather can affect health and immunity. Wear warm clothes and stay covered. Drink hot fluids regularly. Avoid exposure to cold wind. Maintain a healthy diet.",
+  "wheat crop care": "Wheat crop requires proper irrigation and nutrient management. Water the crop at critical growth stages like tillering and flowering. Use recommended fertilizers for better yield. Keep field free from weeds. Monitor regularly for pests and diseases.",
+
+  "rice crop care": "Rice crop needs proper water level in paddy fields. Maintain standing water during growth stages. Use quality seeds and fertilizers for better production. Control weeds and pests regularly. Drain excess water before harvesting.",
+
+  "fertilizer usage": "Fertilizers help improve soil fertility and crop yield. Use correct type and quantity based on crop needs. Apply at the right time during growth stages. Avoid overuse to prevent soil damage. Follow agricultural guidelines.",
+
+  "seed treatment": "Seed treatment protects crops from early diseases. Use recommended chemicals or organic methods before sowing. This improves germination and plant health. Ensure seeds are properly dried after treatment. Follow safety precautions.",
+
+  "crop disease": "Crop diseases can reduce yield if not controlled early. Identify symptoms like spots or discoloration on leaves. Use proper pesticides or fungicides as advised. Remove infected plants quickly. Maintain field hygiene.",
+
+  "water management": "Proper water management is essential for farming. Use water efficiently and avoid wastage. Apply irrigation as per crop requirement. Consider drip or sprinkler methods. Store rainwater for future use.",
+
+  "organic farming tips": "Organic farming uses natural fertilizers and methods. Use compost, manure, and bio-fertilizers. Avoid chemical pesticides and fertilizers. Maintain soil health through crop rotation. Promote eco-friendly farming practices.",
+
+  "animal health": "Healthy animals give better productivity. Provide clean water and nutritious feed daily. Vaccinate animals regularly. Keep shelter clean and hygienic. Consult a vet if any illness appears.",
+
+  "milk increase": "Milk production depends on proper nutrition and care. Feed cattle with green fodder and grains. Provide clean water regularly. Maintain hygiene during milking. Consult vet for supplements if needed.",
+
+  "fish pond care": "Fish farming needs clean and well-maintained water. Ensure proper oxygen level in pond. Feed fish at regular intervals. Avoid overfeeding and pollution. Monitor fish health regularly.",
+
+  "pm kisan details": "PM Kisan scheme provides financial support to farmers. Eligible farmers receive direct income support from government. Register through official portal or local office. Ensure correct bank details are linked. Check status regularly.",
+
+  "farmer scheme": "Government offers many schemes for farmers. These include subsidies, insurance, and financial support. Visit local agriculture office for details. Apply with proper documents. Stay updated with new schemes.",
+
+  "loan for business": "Business loans help start or expand a business. Visit bank with required documents and plan. Choose loan based on your needs and repayment capacity. Maintain good credit history. Repay on time to avoid penalties.",
+
+  "small business idea": "Start a small business based on local demand. Choose low investment ideas like food stall or repair service. Focus on quality and customer trust. Promote your work locally. Gradually expand as profit grows.",
+
+  "village business": "Village businesses can be based on local needs. Options include dairy, shop, or farming services. Use local resources effectively. Keep pricing reasonable. Build strong customer relationships.",
+
+  "earn money": "Earning money depends on your skills and effort. Use your abilities like repair, teaching, or selling products. Start small and grow gradually. Save and reinvest earnings. Avoid risky shortcuts.",
+
+  "self employment": "Self-employment means working for yourself. Start a small business or service using your skills. Plan your work and manage finances properly. Stay consistent and improve quality. Grow step by step.",
+
+  "startup idea": "A startup begins with solving a real problem. Identify a need and create a simple solution. Test your idea with small users. Improve based on feedback. Expand gradually with planning.",
+
+  "women business": "Women can start home-based businesses easily. Options include tailoring, food making, or beauty services. Start with low investment. Focus on quality and hygiene. Build trust with customers.",
+
+  "youth business": "Youth can explore modern and local business ideas. Options include digital services, freelancing, or shops. Learn new skills to increase opportunities. Start small and scale gradually. Stay updated with trends.",
+
+  "shop business": "Opening a shop requires good location and planning. Choose products based on local demand. Maintain product quality and fair pricing. Provide good customer service. Keep stock updated.",
+
+  "daily income idea": "Daily income can come from small services. Options include repair work, tailoring, or food stall. Choose something with regular demand. Work consistently to earn daily. Improve skills over time.",
+
+  "online earning": "Online earning can be done through freelancing or selling products. Learn skills like coding or design. Use trusted platforms to find work. Avoid scams and fake offers. Grow your income gradually.",
+
+  "digital payment help": "Digital payments are safe and convenient. Use UPI or banking apps for transactions. Keep your PIN and OTP secure. Avoid sharing personal details. Check transaction details carefully.",
+  "bank loan help": "To get a bank loan, visit branch with documents. Submit identity proof, income details, and purpose. Choose suitable loan type. Understand interest and repayment terms. Repay on time.",
+  "summer care": "Summer heat can cause dehydration and fatigue. Drink plenty of water and fluids. Avoid going out in direct sunlight. Wear light clothes. Eat fresh and light food.",
+  "period pain relief": "Period pain is caused by uterine contractions during menstruation. Use a hot water bag on the lower abdomen for relief. Drink warm fluids like tea or water. Take proper rest and avoid heavy work. Consult a doctor if pain is severe or unusual.",
+  "severe period pain": "Severe period pain may indicate underlying health issues. Take rest and use heat therapy like a heating pad. Drink warm fluids and stay relaxed. Avoid stress and heavy activity. Consult a doctor if pain is unbearable or frequent.",
+
+  "irregular periods problem": "Irregular periods can occur due to stress or hormonal imbalance. Maintain a healthy diet and regular routine. Exercise and manage stress levels. Avoid junk food and unhealthy habits. Consult a doctor if cycles remain irregular.",
+
+  "missed periods reasons": "Missed periods can happen due to stress, pregnancy, or health issues. Maintain a healthy lifestyle and proper nutrition. Reduce stress and get enough sleep. Track your cycle regularly. Consult a doctor if periods are missed frequently.",
+
+  "heavy bleeding periods": "Heavy bleeding during periods can cause weakness. Maintain an iron-rich diet like spinach and beetroot. Stay hydrated and take rest. Avoid heavy physical activity. Consult a doctor immediately if bleeding is excessive.",
+
+  "white discharge problem": "White discharge is normal but may indicate infection if abnormal. Maintain proper hygiene and wear clean clothes. Avoid tight or synthetic garments. Monitor for itching or smell. Consult a doctor if symptoms persist.",
+
+  "vaginal itching": "Vaginal itching can be caused by infection or poor hygiene. Keep the area clean and dry. Avoid tight clothing and harsh products. Use mild hygiene products only. Consult a doctor if irritation continues.",
+
+  "pcos problem": "PCOS is a hormonal disorder affecting women. Maintain a healthy diet and exercise regularly. Control weight and reduce stress. Follow proper sleep routine. Consult a doctor for treatment and guidance.",
+
+  "pcod treatment": "PCOD can be managed with lifestyle changes. Eat balanced diet and avoid junk food. Exercise regularly to maintain weight. Reduce stress and follow routine. Take medical advice if needed.",
+
+  "hormonal imbalance": "Hormonal imbalance can affect health and mood. Eat nutritious food and maintain healthy lifestyle. Get enough sleep and reduce stress. Exercise regularly. Consult a doctor if symptoms are severe.",
+
+  "pregnancy symptoms": "Early pregnancy signs include missed periods and nausea. Fatigue and mood changes are also common. Take proper rest and eat healthy food. Confirm with a pregnancy test. Consult a doctor for guidance.",
+
+  "early pregnancy care": "Early pregnancy needs proper care and nutrition. Eat healthy food and avoid heavy work. Take regular rest and stay stress-free. Avoid harmful substances. Visit doctor regularly for checkups.",
+
+  "pregnancy diet": "Pregnancy diet should be rich in nutrients. Eat fruits, vegetables, milk, and protein foods. Stay hydrated throughout the day. Avoid junk and unhealthy food. Follow doctor’s dietary advice.",
+
+  "pregnancy weakness": "Weakness during pregnancy is common due to body changes. Eat nutritious food and stay hydrated. Take proper rest and avoid stress. Include iron and protein in diet. Consult doctor if weakness increases.",
+
+  "breast pain": "Breast pain can occur due to hormonal changes. Wear proper support and avoid tight clothing. Apply warm or cold compress if needed. Maintain hygiene. Consult doctor if pain persists.",
+
+  "breast lump": "Breast lump may be harmless or serious. Do not ignore any unusual swelling. Check regularly for changes. Avoid self-medication. Consult a doctor immediately for proper diagnosis.",
+
+  "anemia in women": "Anemia is caused by low iron levels in the body. Eat iron-rich foods like spinach and jaggery. Stay hydrated and maintain balanced diet. Avoid skipping meals. Consult doctor for supplements if needed.",
+
+  "iron deficiency": "Iron deficiency leads to weakness and fatigue. Include green vegetables and iron-rich foods. Maintain proper nutrition daily. Avoid tea or coffee with meals. Consult doctor if symptoms continue.",
+
+  "calcium deficiency": "Calcium deficiency weakens bones and teeth. Drink milk and eat dairy products. Include calcium-rich foods in diet. Get sunlight exposure for vitamin D. Consult doctor if needed.",
+
+  "bone weakness": "Weak bones can lead to pain and fractures. Take calcium and vitamin-rich food. Exercise regularly to strengthen bones. Avoid unhealthy habits. Seek medical advice if pain continues.",
+
+  "thyroid problem": "Thyroid issues affect metabolism and energy levels. Take prescribed medicines regularly. Maintain healthy diet and routine. Monitor symptoms closely. Consult doctor for regular checkups.",
+
+  "weight gain in females": "Weight gain can be due to diet or lifestyle. Eat balanced meals and avoid junk food. Exercise regularly to stay fit. Maintain proper routine. Track your progress.",
+
+  "weight loss tips": "Weight loss requires discipline and consistency. Avoid junk and sugary food. Exercise daily and stay active. Drink enough water. Follow a healthy routine.",
+
+  "skin care for women": "Healthy skin needs proper care and nutrition. Drink enough water and eat fruits. Keep skin clean and moisturized. Avoid harsh products. Protect skin from sun exposure.",
+
+  "hair fall in females": "Hair fall can be due to stress or poor diet. Eat protein-rich food and apply oil regularly. Avoid excessive heat and chemicals. Maintain hair hygiene. Consult doctor if severe.",
+
+  "dandruff problem": "Dandruff is caused by dry scalp or infection. Keep scalp clean and use anti-dandruff shampoo. Avoid scratching the scalp. Maintain hair hygiene. Consult doctor if it persists.",
+
+  "stress in women": "Stress can affect physical and mental health. Practice yoga or meditation regularly. Take breaks and relax. Talk to someone for support. Maintain a healthy routine.",
+
+  "mental health for women": "Mental health is important for overall well-being. Share your feelings with trusted people. Take rest and avoid stress. Practice relaxation techniques. Seek professional help if needed.",
+
+  "sleep problems": "Sleep problems can affect health and energy. Maintain a regular sleep schedule. Avoid screens before sleeping. Create a calm environment. Consult doctor if issue continues.",
+   "fever in child": "Fever in children is usually due to infection. Keep the child hydrated and give light food. Monitor temperature regularly. Use medicine only if prescribed. Consult a doctor if fever is high or lasts more than 2 days.",
+
+  "child cold": "Cold in children is common and usually mild. Keep the child warm and give warm fluids. Avoid cold food and exposure. Ensure proper rest. Consult a doctor if symptoms worsen.",
+
+  "child cough": "Cough in children may be due to infection or allergy. Give warm fluids and use steam if suitable. Keep child away from dust and cold air. Ensure rest. See a doctor if cough persists.",
+
+  "child nutrition": "Proper nutrition is essential for child growth. Give balanced diet with fruits, vegetables, and milk. Include protein-rich foods. Maintain regular meal times. Avoid junk food.",
+
+  "child weakness": "Weakness in children may be due to poor diet. Provide nutritious food and proper rest. Ensure hydration and regular meals. Encourage physical activity. Consult doctor if weakness continues.",
+
+  "eye redness": "Eye redness may be due to infection or irritation. Wash eyes with clean water and avoid touching. Rest eyes and avoid screens. Use clean cloth if needed. Consult doctor if redness persists.",
+
+  "blurred vision": "Blurred vision can be caused by eye strain or health issues. Reduce screen time and rest eyes. Maintain proper lighting while reading. Eat healthy food. Consult eye specialist if it continues.",
+
+  "ear blockage": "Ear blockage may occur due to wax or infection. Do not insert objects into ear. Keep ear dry and clean. Avoid self-treatment. Consult a doctor if discomfort continues.",
+
+  "skin dryness": "Dry skin can be caused by lack of moisture. Apply moisturizer regularly. Drink enough water daily. Avoid harsh soaps. Protect skin from extreme weather.",
+
+  "sun allergy": "Sun allergy causes itching or rash on exposure. Avoid direct sunlight and wear protective clothing. Use sunscreen when outdoors. Keep skin cool. Consult doctor if severe.",
+
+  "acid reflux": "Acid reflux causes burning sensation in chest. Avoid oily and spicy food. Eat small meals and do not lie down immediately. Drink warm water. Consult doctor if frequent.",
+
+  "liver health": "Healthy liver is important for digestion. Avoid alcohol and unhealthy food. Eat balanced diet with fruits and vegetables. Stay hydrated. Exercise regularly.",
+
+  "kidney care": "Kidneys help filter waste from the body. Drink plenty of water daily. Avoid excess salt and processed food. Maintain healthy lifestyle. Consult doctor for regular checkups.",
+
+  "urine problem": "Urine problems may indicate infection or dehydration. Drink more water and maintain hygiene. Avoid holding urine for long. Monitor symptoms. Consult doctor if pain or burning occurs.",
+
+  "burn injury": "Burn injuries need immediate care. Apply cold water on affected area. Do not apply harmful substances. Cover with clean cloth. Seek medical help if burn is severe.",
+
+  "fertility diet": "Fertility depends on proper nutrition and health. Eat foods rich in vitamins and minerals. Maintain healthy weight. Avoid junk food and stress. Follow doctor’s advice.",
+
+  "pregnancy checkup": "Regular checkups are important during pregnancy. Visit doctor as per schedule. Monitor baby growth and health. Follow medical advice strictly. Do necessary tests on time.",
+
+  "baby care": "Baby care requires hygiene and attention. Keep baby clean and feed properly. Ensure proper sleep and comfort. Handle baby gently. Visit doctor for regular checkups.",
+
+  "child vaccination": "Vaccination protects children from diseases. Follow proper vaccination schedule. Visit health center on time. Keep records updated. Do not miss important vaccines.",
+
+  "eye watering": "Eye watering may be due to irritation or allergy. Avoid dust and pollution. Wash eyes with clean water. Do not rub eyes. Consult doctor if it continues.",
+
+  "ear ringing": "Ear ringing can be due to noise or health issues. Avoid loud sounds and rest ears. Maintain ear hygiene. Do not insert objects. Consult doctor if persistent.",
+
+  "nose bleeding": "Nose bleeding may occur due to dryness or injury. Sit upright and apply pressure on nose. Avoid lying down. Keep nasal area moist. Seek help if bleeding continues.",
+
+  "tooth sensitivity": "Tooth sensitivity causes pain while eating hot or cold food. Avoid extreme temperature foods. Use sensitive toothpaste. Maintain oral hygiene. Consult dentist if severe.",
+
+  "mouth infection": "Mouth infections can cause pain or ulcers. Maintain oral hygiene and rinse mouth regularly. Avoid spicy food. Drink plenty of water. Consult dentist if it worsens.",
+
+  "fatigue": "Fatigue is caused by lack of rest or poor nutrition. Take proper sleep and eat healthy food. Stay hydrated. Avoid overwork. Consult doctor if fatigue persists.",
+
+  "low stamina": "Low stamina reduces energy and performance. Exercise regularly to improve strength. Eat balanced diet and stay hydrated. Get proper rest. Avoid unhealthy habits.",
+
+  "healthy lifestyle": "Healthy lifestyle includes proper diet, exercise, and sleep. Avoid junk food and harmful habits. Stay active and maintain routine. Drink enough water. Focus on long-term health.",
+
+  "daily routine": "A good routine improves productivity and health. Wake up early and plan your day. Include time for work, exercise, and rest. Stay consistent. Avoid laziness and distractions.",
+
+  "good habits": "Good habits improve quality of life. Maintain discipline and cleanliness. Eat healthy and stay active. Respect time and responsibilities. Practice positive thinking.",
+
+  "bad habits": "Bad habits can harm health and growth. Avoid smoking, junk food, and laziness. Replace with positive activities. Stay disciplined. Focus on self-improvement.",
+
+  "sleep improvement": "Good sleep is important for health. Avoid screens before bedtime. Maintain fixed sleep schedule. Create a calm environment. Consult doctor if sleep issues continue.",
+   "emergency help": "In any emergency, call 112 immediately for assistance. Stay calm and provide clear information about the situation. Help injured people only if safe to do so. Follow instructions from emergency services. Do not panic and act responsibly.",
+
+  "ambulance": "Ambulance services can be reached by calling 102 or 108. Provide exact location and patient condition clearly. Stay with the patient and offer basic help if possible. Do not delay calling for help. Keep emergency numbers saved.",
+
+  "police help": "For police assistance, call 100 or 112 immediately. Report the issue clearly and provide location details. Stay safe and avoid confrontation. Follow instructions given by police. Cooperate fully during emergencies.",
+
+  "women helpline": "Women can call 1091 for safety and support. Share your location and situation clearly. Seek help immediately in case of danger. Stay in a safe place until help arrives. Do not ignore warning signs.",
+
+  "child helpline": "Child helpline number is 1098 for support and protection. Report any issue related to child safety. Provide clear information to authorities. Ensure child is in a safe environment. Act quickly in emergencies.",
+
+  "mental health help": "Mental health support is available via helpline 9152987821. Talk openly about your feelings with professionals. Do not ignore stress or depression. Seek help early for better recovery. Support from family also helps.",
+
+  "farmer helpline": "Farmers can call 1800-180-1551 for assistance. Get information on schemes and farming issues. Keep your details ready before calling. Use the service for guidance. Stay updated with government support.",
+
+  "health helpline": "For general health queries, call 104. Explain your symptoms clearly to get proper advice. Follow instructions given by experts. Use it for non-emergency health support. Visit doctor if needed.",
+
+  "fire emergency": "In case of fire, call 101 immediately. Move to a safe place and avoid smoke inhalation. Do not panic or run blindly. Use fire extinguisher if trained. Help others safely if possible.",
+
+  "road accident help": "In accidents, call 108 for emergency medical help. Provide first aid if trained. Do not move injured person unnecessarily. Keep the area safe from further harm. Wait for professionals to arrive.",
+
+  "first aid": "First aid helps manage injuries before medical help arrives. Clean wounds and apply bandage. Keep the person calm and stable. Avoid unnecessary movement. Seek professional help quickly.",
+
+  "snake bite": "Snake bite is a medical emergency. Keep the person calm and still. Do not try home remedies. Rush to nearest hospital immediately. Avoid tight bandaging or cutting the wound.",
+
+  "fire safety": "Fire safety prevents accidents and damage. Keep fire extinguishers ready. Avoid careless handling of flammable items. Maintain electrical safety. Educate family about emergency steps.",
+
+  "flood safety": "During floods, move to higher ground immediately. Avoid walking or driving through water. Keep emergency kit ready. Follow government warnings. Stay updated through reliable sources.",
+
+  "clean drinking water": "Drink clean and safe water to avoid diseases. Boil water or use filters before drinking. Store water in clean containers. Avoid contaminated sources. Maintain hygiene in storage.",
+
+  "water contamination": "Contaminated water can cause serious illness. Avoid drinking dirty or unknown water sources. Use purification methods. Keep storage containers clean. Report issues if found.",
+
+  "sanitation": "Proper sanitation prevents diseases and infections. Use toilets and avoid open defecation. Keep surroundings clean. Dispose waste properly. Promote hygiene practices.",
+
+  "waste disposal": "Proper waste disposal keeps environment clean. Separate dry and wet waste. Dispose garbage in designated areas. Avoid littering. Recycle when possible.",
+
+  "environment protection": "Protecting environment ensures a better future. Reduce pollution and plant trees. Avoid plastic use. Save water and energy. Spread awareness in community.",
+
+  "plastic waste": "Plastic waste harms environment and health. Avoid single-use plastics. Use eco-friendly alternatives. Dispose plastic properly. Promote recycling practices.",
+
+  "tree plantation": "Planting trees improves environment and air quality. Choose suitable plants for your area. Water and care for them regularly. Encourage community participation. Protect existing trees.",
+
+  "electricity saving": "Saving electricity reduces cost and energy waste. Switch off unused appliances. Use energy-efficient devices. Avoid overuse of electricity. Promote awareness at home.",
+
+  "solar energy": "Solar energy is clean and renewable. Use solar panels for electricity. It reduces electricity bills. Requires low maintenance. Helps environment protection.",
+
+  "bank account opening": "To open a bank account, visit branch with ID proof. Fill application form and submit documents. Choose suitable account type. Maintain minimum balance if required. Use account safely.",
+
+  "atm usage": "Use ATM safely for transactions. Keep your PIN confidential. Avoid using ATM in unsafe places. Check transaction details. Report any issue to bank immediately.",
+
+  "money saving": "Saving money helps in future security. Save small amounts regularly. Avoid unnecessary expenses. Plan your budget properly. Invest wisely if possible.",
+
+  "financial planning": "Financial planning helps manage income and expenses. Track your spending habits. Save and invest for future needs. Avoid unnecessary loans. Maintain financial discipline.",
+
+  "cyber fraud": "Cyber fraud can lead to financial loss. Do not click unknown links. Avoid sharing personal details online. Use secure websites only. Report fraud immediately.",
+
+  "otp safety": "OTP is confidential and should not be shared. Never tell OTP to anyone. Banks never ask for OTP. Keep your transactions secure. Report misuse immediately.",
+  
+  "password safety": "Strong passwords protect your accounts. Use a mix of letters, numbers, and symbols. Do not share passwords. Change them regularly. Avoid using same password everywhere.",
+
+  "clean village": "Keeping village clean improves health and environment. Dispose waste properly. Avoid littering public places. Promote hygiene among people. Work together as a community.",
+
+  "village cleanliness": "Clean surroundings prevent diseases. Keep streets and drains clean. Avoid dumping waste anywhere. Maintain proper sanitation. Encourage community participation.",
+
+  "public safety": "Public safety ensures protection in shared spaces. Stay alert and aware of surroundings. Avoid risky situations. Follow rules and guidelines. Report suspicious activities.",
+
+  "travel safety": "Travel safely by planning ahead. Keep belongings secure. Avoid unknown or unsafe routes. Stay alert during journey. Share travel details with family.",
+
+  "bike safety": "Bike safety is important to prevent accidents. Always wear helmet. Follow traffic rules strictly. Avoid overspeeding. Maintain your vehicle regularly.",
+
+  "fuel saving": "Fuel saving reduces cost and pollution. Drive smoothly and avoid sudden acceleration. Maintain vehicle properly. Check tire pressure. Use fuel-efficient routes.",
+
+  "vehicle maintenance": "Proper vehicle maintenance ensures safety and performance. Check engine, brakes, and oil regularly. Service vehicle on time. Avoid overloading. Fix issues early.",
+
+  "daily motivation": "Motivation helps achieve goals and success. Stay positive and focused. Set small achievable goals. Learn from failures. Keep improving daily.",
+
+  "goal setting": "Goal setting gives direction in life. Set clear and realistic goals. Break them into small steps. Track progress regularly. Stay consistent and disciplined.",
+
+  "confidence building": "Confidence grows with practice and effort. Believe in your abilities. Improve skills continuously. Face challenges with courage. Learn from mistakes.",
+
+  "stress management": "Managing stress improves mental health. Practice yoga or meditation. Take breaks and relax. Talk to someone if needed. Maintain a balanced routine."
 }

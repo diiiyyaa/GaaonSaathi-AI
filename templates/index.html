@@ -1,107 +1,345 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>GaaonSaathi AI</title>
-    <link rel="manifest" href="{{ url_for('static', filename='manifest.json') }}">
-    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<title>GaaonSaathi AI</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 </head>
 
-<body>
+<body> 
 
 <div class="container">
 
-    <h1>🌲 GaaonSaathi AI</h1>
+<h1 id="title">🌲 GaaonSaathi AI</h1>
 
-    <div class="subtitle">
-        Low-Bandwidth Voice & Text Assistant for Rural Areas
-    </div>
+<div class="subtitle" id="subtitle">
+Low-Bandwidth Voice & Text Assistant for Rural Areas
+</div>
 
-    <!-- ================= TEXT MODE ================= -->
-    <form method="POST" class="form-box">
+<!-- TEXT -->
+<form method="POST" class="form-box">
 
-        <label>Select Language:</label>
+<label id="label1">Select Language:</label>
 
-        <select name="language" class="dropdown" required>
-            <option value="en">English</option>
-            <option value="hi">Hindi (हिन्दी)</option>
-            <option value="mr">Marathi (मराठी)</option>
-            <option value="bn">Bengali (বাংলা)</option>
-            <option value="ta">Tamil (தமிழ்)</option>
-            <option value="gu">Gujarati (ગુજરાતી)</option>
-        </select>
+<select name="language" id="languageSelect" class="dropdown">
+<option value="en">English</option>
+<option value="hi">Hindi</option>
+<option value="mr">Marathi</option>
+<option value="bn">Bengali</option>
+<option value="ta">Tamil</option>
+<option value="gu">Gujarati</option>
+</select>
 
-        <input 
-            type="text" 
-            name="query" 
-            class="input-box"
-            placeholder="Type your question here..."
-            required
-        >
+<input type="text" name="query" id="inputBox" class="input-box"
+placeholder="Type your question here...">
 
-        <button type="submit" class="btn">
-            Ask (Type)
-        </button>
-    </form>
+<button type="submit" class="btn" id="askBtn">Ask (Type)</button>
 
-    <br><br>
+</form>
 
-    <!-- ================= VOICE MODE ================= -->
-    <form method="POST" class="form-box">
+<!-- VOICE -->
+<form method="POST" class="form-box">
 
-        <input type="hidden" name="voice" value="1">
+<input type="hidden" name="voice" value="1">
 
-        <label>Select Language:</label>
+<label id="label2">Select Language:</label>
 
-        <select name="language" class="dropdown" required>
-            <option value="en">English</option>
-            <option value="hi">Hindi (हिन्दी)</option>
-            <option value="mr">Marathi (मराठी)</option>
-            <option value="bn">Bengali (বাংলা)</option>
-            <option value="ta">Tamil (தமிழ்)</option>
-            <option value="gu">Gujarati (ગુજરાતી)</option>
-        </select>
+<select name="language" id="languageSelectVoice" class="dropdown">
+<option value="en">English</option>
+<option value="hi">Hindi</option>
+<option value="mr">Marathi</option>
+<option value="bn">Bengali</option>
+<option value="ta">Tamil</option>
+<option value="gu">Gujarati</option>
+</select>
 
-        <button type="submit" class="btn voice-btn">
-            🎤 Speak
-        </button>
+<button type="submit" class="btn voice-btn" id="speakBtn">🎤 Speak</button>
 
-    </form>
+</form>
 
-    <!-- ================= OUTPUT SECTION ================= -->
-   <!-- ================= OUTPUT SECTION ================= -->
+<button onclick="openEmergency()" class="emergency-btn" id="emergencyBtn">
+🚨 Emergency
+</button>
+
+<!-- OUTPUT -->
+<div class="output-section">
 
 {% if spoken_text %}
-    <div class="user-text">
-        <b>You said:</b> {{ spoken_text }}
-    </div>
-{% endif %}
-
-{% if category %}
-    <div class="category-badge">
-        {{ category }}
-    </div>
+<div class="user-bubble">
+<span id="youText">You:</span> {{ spoken_text }}
+</div>
 {% endif %}
 
 {% if response %}
-    <div class="response-box">
-        {{ response }}
-    </div>
+<div class="ai-output-card">
+
+<div class="ai-header">🤖 GaaonSaathi AI</div>
+
+{% if category %}
+<div class="category-tag">{{ category }}</div>
 {% endif %}
+
+<div class="ai-response">{{ response }}</div>
+
+<!-- ✅ Suggestions -->
+<div id="suggestions" class="suggestions"></div>
 
 {% if audio_file %}
-    <audio controls autoplay>
-        <source src="{{  audio_file }}" type="audio/wav">
-    </audio>
+<audio controls autoplay>
+<source src="{{ audio_file }}" type="audio/wav">
+</audio>
 {% endif %}
 
+</div>
+{% endif %}
+
+</div>
+
+</div>
+
+<!-- 🚨 EMERGENCY PANEL -->
+<div id="emergencyPanel" class="emergency-panel" style="display:none;">
+
+<h2 id="emergencyTitle"></h2>
+
+<button id="btnAmbulance" onclick="callAmbulance()" class="em-btn"></button>
+<button id="btnPolice" onclick="callPolice()" class="em-btn"></button>
+<button id="btnHospital" onclick="showHospitals()" class="em-btn"></button>
+
+<div id="hospitalList" style="display:none; margin-top:20px;">
+<h3 id="hospitalTitle"></h3>
+<p id="locationText"></p>
+<div id="hospitalItems"></div>
+</div>
+
+<br>
+<button onclick="closeEmergency()" class="close-btn" id="closeBtn"></button>
+
+</div>
+
 <script>
-if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register(
-        "{{ url_for('static', filename='service-worker.js') }}"
-    );
+
+/* ================= UI TEXT ================= */
+const uiText = {
+
+en:{
+title:"🌲 GaaonSaathi AI",
+subtitle:"Low-Bandwidth Voice & Text Assistant for Rural Areas",
+select:"Select Language:",
+ask:"Ask (Type)",
+speak:"🎤 Speak",
+placeholder:"Type your question here...",
+emergency:"🚨 Emergency",
+ambulance:"🚑 Ambulance",
+police:"👮 Police",
+hospitals:"🏥 Health Services",
+hospitalTitle:"🏥 Nearby Rural Health Services",
+location:"📍 Available in your nearby rural area",
+list:["PHC","CHC","Sub Centre","District Hospital","Jan Aushadhi","Ayushman Centre","Mobile Unit","Local Doctor"],
+close:"Close",
+you:"You:",
+callAmb:"Call 108",
+callPol:"Call 100"
+},
+
+hi:{
+title:"🌲 गांवसाथी AI",
+subtitle:"ग्रामीण क्षेत्रों के लिए सहायक",
+select:"भाषा चुनें:",
+ask:"पूछें",
+speak:"🎤 बोलें",
+placeholder:"अपना सवाल लिखें...",
+emergency:"🚨 आपातकाल",
+ambulance:"🚑 एम्बुलेंस",
+police:"👮 पुलिस",
+hospitals:"🏥 स्वास्थ्य सेवाएं",
+hospitalTitle:"🏥 नजदीकी स्वास्थ्य सेवाएं",
+location:"📍 आपके क्षेत्र में उपलब्ध",
+list:["प्राथमिक केंद्र","समुदाय केंद्र","उप केंद्र","जिला अस्पताल","जन औषधि","आयुष्मान","मोबाइल सेवा","स्थानीय डॉक्टर"],
+close:"बंद करें",
+you:"आप:",
+callAmb:"108 पर कॉल करें",
+callPol:"100 पर कॉल करें"
+},
+
+mr:{
+title:"🌲 गावसाथी AI",
+subtitle:"ग्रामीण भागांसाठी सहाय्यक",
+select:"भाषा निवडा:",
+ask:"विचारा",
+speak:"🎤 बोला",
+placeholder:"प्रश्न लिहा...",
+emergency:"🚨 आपत्काल",
+ambulance:"🚑 रुग्णवाहिका",
+police:"👮 पोलीस",
+hospitals:"🏥 आरोग्य सेवा",
+hospitalTitle:"🏥 जवळच्या सेवा",
+location:"📍 तुमच्या भागात उपलब्ध",
+list:["प्राथमिक केंद्र","समुदाय केंद्र","उप केंद्र","जिल्हा रुग्णालय","जन औषध","आयुष्मान","मोबाइल","डॉक्टर"],
+close:"बंद करा",
+you:"तुम्ही:",
+callAmb:"108 वर कॉल करा",
+callPol:"100 वर कॉल करा"
+},
+
+bn:{
+title:"🌲 গাঁওসাথী AI",
+subtitle:"গ্রামের জন্য সহায়ক",
+select:"ভাষা নির্বাচন করুন:",
+ask:"জিজ্ঞাসা করুন",
+speak:"🎤 বলুন",
+placeholder:"প্রশ্ন লিখুন...",
+emergency:"🚨 জরুরি",
+ambulance:"🚑 অ্যাম্বুলেন্স",
+police:"👮 পুলিশ",
+hospitals:"🏥 স্বাস্থ্য পরিষেবা",
+hospitalTitle:"🏥 নিকটবর্তী পরিষেবা",
+location:"📍 আপনার এলাকায় উপলব্ধ",
+list:["প্রাথমিক কেন্দ্র","কমিউনিটি কেন্দ্র","উপ কেন্দ্র","জেলা হাসপাতাল","জন ঔষধ","আয়ুষ্মান","মোবাইল","ডাক্তার"],
+close:"বন্ধ করুন",
+you:"আপনি:",
+callAmb:"108 নম্বরে কল করুন",
+callPol:"100 নম্বরে কল করুন"
+},
+
+ta:{
+title:"🌲 கிராமசாதி AI",
+subtitle:"கிராமங்களுக்கு உதவி",
+select:"மொழி தேர்வு:",
+ask:"கேள்",
+speak:"🎤 பேசு",
+placeholder:"கேள்வி எழுதுங்கள்...",
+emergency:"🚨 அவசரம்",
+ambulance:"🚑 ஆம்புலன்ஸ்",
+police:"👮 போலீஸ்",
+hospitals:"🏥 சுகாதாரம்",
+hospitalTitle:"🏥 அருகிலுள்ள சேவைகள்",
+location:"📍 உங்கள் பகுதியில் கிடைக்கும்",
+list:["மையம்","சமூக மையம்","உப மையம்","மாவட்டம்","மருந்தகம்","ஆயுஷ்மான்","மொபைல்","மருத்துவர்"],
+close:"மூடு",
+you:"நீங்கள்:",
+callAmb:"108 அழைக்கவும்",
+callPol:"100 அழைக்கவும்"
+},
+
+gu:{
+title:"🌲 ગામસાથી AI",
+subtitle:"ગ્રામ્ય માટે સહાયક",
+select:"ભાષા પસંદ કરો:",
+ask:"પૂછો",
+speak:"🎤 બોલો",
+placeholder:"પ્રશ્ન લખો...",
+emergency:"🚨 ઇમરજન્સી",
+ambulance:"🚑 એમ્બ્યુલન્સ",
+police:"👮 પોલીસ",
+hospitals:"🏥 આરોગ્ય",
+hospitalTitle:"🏥 નજીકની સેવા",
+location:"📍 તમારા વિસ્તારમાં ઉપલબ્ધ",
+list:["પ્રાથમિક કેન્દ્ર","સમુદાય","ઉપ કેન્દ્ર","જિલ્લા હોસ્પિટલ","જન ઔષધી","આયુષ્માન","મોબાઇલ","ડોક્ટર"],
+close:"બંધ કરો",
+you:"તમે:",
+callAmb:"108 પર કોલ કરો",
+callPol:"100 પર કોલ કરો"
 }
+
+};
+
+/* ================= SUGGESTIONS ================= */
+const suggestionsData = {
+en:["🌾 Farming","🩺 Fever","🤰 Pregnancy","🩸 Period","👩 Women Health","💊 Medicine"],
+hi:["🌾 खेती","🩺 बुखार","🤰 गर्भ","🩸 पीरियड","👩 महिला","💊 दवा"],
+mr:["🌾 शेती","🩺 ताप","🤰 गर्भ","🩸 पाळी","👩 महिला","💊 औषध"],
+bn:["🌾 কৃষি","🩺 জ্বর","🤰 গর্ভ","🩸 মাসিক","👩 মহিলা","💊 ওষুধ"],
+ta:["🌾 விவசாயம்","🩺 காய்ச்சல்","🤰 கர்ப்பம்","🩸 மாதவிடாய்","👩 பெண்கள்","💊 மருந்து"],
+gu:["🌾 ખેતી","🩺 તાવ","🤰 ગર્ભ","🩸 પિરિયડ","👩 મહિલા","💊 દવા"]
+};
+
+/* ================= FUNCTIONS ================= */
+
+function getLang(){
+return document.getElementById("languageSelect").value || "en";
+}
+
+function updateUI(){
+let lang=getLang();
+let t=uiText[lang]||uiText["en"];
+
+document.getElementById("title").innerText=t.title;
+document.getElementById("subtitle").innerText=t.subtitle;
+document.getElementById("label1").innerText=t.select;
+document.getElementById("label2").innerText=t.select;
+document.getElementById("askBtn").innerText=t.ask;
+document.getElementById("speakBtn").innerText=t.speak;
+document.getElementById("inputBox").placeholder=t.placeholder;
+document.getElementById("emergencyBtn").innerText=t.emergency;
+
+document.getElementById("emergencyTitle").innerText=t.emergency;
+document.getElementById("btnAmbulance").innerText=t.ambulance;
+document.getElementById("btnPolice").innerText=t.police;
+document.getElementById("btnHospital").innerText=t.hospitals;
+
+document.getElementById("hospitalTitle").innerText=t.hospitalTitle;
+document.getElementById("locationText").innerText=t.location;
+
+let listHTML="";
+t.list.forEach(i=>{listHTML+="<p>• "+i+"</p>";});
+document.getElementById("hospitalItems").innerHTML=listHTML;
+
+document.getElementById("closeBtn").innerText=t.close;
+
+if(document.getElementById("youText")){
+document.getElementById("youText").innerText=t.you;
+}
+
+showSuggestions();
+}
+
+function showSuggestions(){
+let lang=getLang();
+let box=document.getElementById("suggestions");
+if(!box) return;
+
+box.innerHTML="";
+(suggestionsData[lang]||suggestionsData["en"]).forEach(item=>{
+let btn=document.createElement("button");
+btn.innerText=item;
+btn.className="suggest-btn";
+btn.onclick=()=>document.getElementById("inputBox").value=item;
+box.appendChild(btn);
+});
+}
+
+function openEmergency(){
+updateUI();
+document.getElementById("emergencyPanel").style.display="block";
+}
+
+function closeEmergency(){
+document.getElementById("emergencyPanel").style.display="none";
+}
+
+function showHospitals(){
+document.getElementById("hospitalList").style.display="block";
+}
+
+function callAmbulance(){
+let t=uiText[getLang()];
+alert(t.callAmb);
+}
+
+function callPolice(){
+let t=uiText[getLang()];
+alert(t.callPol);
+}
+
+/* INIT */
+document.getElementById("languageSelect").addEventListener("change",updateUI);
+document.getElementById("languageSelectVoice").addEventListener("change",updateUI);
+window.onload=updateUI;
+
 </script>
 
 </body>
